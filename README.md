@@ -1,5 +1,7 @@
 # Software Design for Agents
 
+![How this skill works: you give your agent a prompt, it picks the rules that fit from a set of 28, weighs the trade-offs, then designs and writes the code.](assets/how-it-works.png)
+
 Software design heuristics for AI coding agents, derived from *A Philosophy of Software Design* by John Ousterhout and extended with supplemental architecture rules for broader system design trade-offs.
 
 Works with Claude, OpenAI Codex, Gemini, Cursor, Aider, and other coding agents.
@@ -106,7 +108,7 @@ If a rule and the context disagree, the agent should reason from the trade-offs,
 
 Not every ambiguity should trigger a pause. Use the rules to surface boundary conditions and ask questions only when the unresolved ambiguity would materially change the design, semantics, or architectural trade-off.
 
-For architecture-level work across services, deployment boundaries, data ownership, or operational design, also consult the supplemental architecture mistake patterns listed in [rules/_index.md](/Users/kyle/Desktop/software-design-for-agents/rules/_index.md).
+For architecture-level work across services, deployment boundaries, data ownership, or operational design, also consult the supplemental architecture mistake patterns listed in [rules/_index.md](rules/_index.md).
 
 ## Contributing
 
